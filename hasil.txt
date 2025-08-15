@@ -1,0 +1,9 @@
+Akun: senatmahasiswamdp
+  - roihan.adhen: sudah follow
+  - ahsnadnd: tidak follow
+  - dedi.tries: sudah follow
+
+Akun: himsi.umdp
+  - roihan.adhen: tidak follow
+  - ahsnadnd: tidak follow
+  - dedi.tries: sudah follow
